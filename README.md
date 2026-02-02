@@ -129,7 +129,7 @@ This is a personal project in active development. Contributions, suggestions, an
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the CUSTOM MADE License.
 
 ---
 
